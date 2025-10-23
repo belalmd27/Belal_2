@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>image gallery</title>
+  <link rel="stylesheet" href="style.css">
+  <script></script>
+</head>
+<body>
+    <div class="Full-img" id="fullimgBox">
+      <img src="IMG-20250729-WA0037.jpg" id="fullimg">
+      <span onclick="closefullimg()">X</span>
+    </div>
+    <div class="img-gallery">
+      <img src="pasta.jpg" alt="pasta" onclick="openfullimg(this.src)">
+      <img src="resturant - Copy.avif" alt="resturant" onclick="openfullimg(this.src)">
+      <img src="pizza.jpg" alt="pizza" onclick="openfullimg(this.src)">
+      <img src="burgger.avif" alt="burgger" onclick="openfullimg(this.src)">
+      <img src="camera.jpg" alt="camera" onclick="openfullimg(this.src)">
+      <img src="IMG-20250729-WA0037.jpg" alt="rasmika" onclick="openfullimg(this.src)">
+      <img src="moniter.png" alt="moniter" onclick="openfullimg(this.src)">
+      <img src="webcam.png" alt="webcam" onclick="openfullimg(this.src)">
+    </div>
+     <script>
+      var fullimgBox = document.getElementById("fullimgBox");
+      var fullimg = document.getElementById("fullimg");
+
+      function openfullimg(pic){
+        fullimgBox.style.display = "flex"
+        fullimg.src = pic;
+      }
+      function closefullimg(){
+        fullimgBox.style.display = "none";
+      }
+     </script>
+</body>
+</html>
